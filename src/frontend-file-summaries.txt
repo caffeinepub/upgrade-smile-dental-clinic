@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders all sections of the dental clinic website in order with toast notifications.",
+  "frontend/src/components/HeroSection.tsx": "Hero section with clinic branding, tagline, CTA buttons for booking and calling, and appointment modal integration.",
+  "frontend/src/components/AboutSection.tsx": "About section displaying the clinic's mission statement and key statistics with icons.",
+  "frontend/src/components/ServicesSection.tsx": "Services section showcasing seven dental services in a responsive grid with icons and descriptions.",
+  "frontend/src/components/WhyChooseUsSection.tsx": "Why Choose Us section highlighting five key features including 24/7 availability and operational details.",
+  "frontend/src/components/ReviewsSection.tsx": "Reviews section displaying 5.0 Google rating and three patient testimonials with star ratings.",
+  "frontend/src/components/ContactSection.tsx": "Contact section with clinic information, embedded Google Map, contact form, and get directions button.",
+  "frontend/src/components/Footer.tsx": "Footer with clinic info, quick navigation links, social media icons, and attribution with smooth scroll functionality.",
+  "frontend/src/components/AppointmentModal.tsx": "Modal dialog wrapper for the appointment booking form with proper accessibility.",
+  "frontend/src/components/AppointmentForm.tsx": "Appointment booking form with validation that submits data to the backend and shows success notifications.",
+  "frontend/src/hooks/useQueries.ts": "React Query hook for submitting appointment requests to the backend with proper error handling.",
+  "frontend/src/index.css": "Global styles with dental-themed OKLCH color system (blue variations), smooth scrolling, and custom utility classes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with dental color palette, custom fonts (Inter, Poppins), and extended theme tokens."
+}

@@ -1,0 +1,226 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Upgrade Smile Dental Clinic Website Frontend",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create hero section with clinic name, tagline, and CTA buttons for booking and calling",
+      "acceptanceCriteria": [
+        "Hero section displays clinic name prominently",
+        "Tagline 'Your Smile, Our Priority' is visible",
+        "Two CTA buttons are present: 'Book Appointment' and 'Call Now'",
+        "'Call Now' button triggers call to 081006 85532"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create hero section component displaying 'Upgrade Smile Dental Clinic', tagline 'Your Smile, Our Priority', and two CTA buttons ('Book Appointment' and 'Call Now'). The 'Call Now' button links to tel:08100685532. Use the generated hero background image at frontend/public/assets/generated/hero-dental.dim_1920x1080.png. Include the clinic logo from frontend/public/assets/generated/logo-upgrade-smile.dim_200x200.png."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render HeroSection component at the top of the main page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create About Us section with exact clinic description text",
+      "acceptanceCriteria": [
+        "About section is present on the page",
+        "Full clinic description text is displayed verbatim"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AboutSection.tsx",
+          "operation": "create",
+          "description": "Create About Us section component displaying the exact clinic description: 'Upgrade Smile Dental Clinic for a Healthy Smile. At Upgrade Smile, we are committed to providing top-quality dental care with advanced technology and a patient-centered approach. Our experienced team offers a full range of dental services, including preventive care, cosmetic dentistry, orthodontics, and restorative treatments. We prioritize patient comfort, ensuring a stress-free and personalized experience in a modern, welcoming environment. Whether you need routine check-ups, teeth whitening, dental implants, or smile makeovers, we are dedicated to helping you achieve optimal oral health and confidence.'"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render AboutSection component after HeroSection in the main page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create Services section listing seven dental services with visual presentation",
+      "acceptanceCriteria": [
+        "Services section displays all seven services",
+        "Each service has clear visual separation",
+        "Services are easily readable and well-organized"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ServicesSection.tsx",
+          "operation": "create",
+          "description": "Create Services section component displaying seven dental services: Preventive Care, Cosmetic Dentistry, Orthodontics, Dental Implants, Teeth Whitening, Smile Makeovers, and Restorative Treatments. Each service should use its corresponding icon from frontend/public/assets/generated/: icon-preventive.dim_64x64.png, icon-cosmetic.dim_64x64.png, icon-orthodontics.dim_64x64.png, icon-implants.dim_64x64.png, icon-whitening.dim_64x64.png, icon-makeover.dim_64x64.png, and icon-restorative.dim_64x64.png. Display services in a grid layout with clear visual separation."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ServicesSection component after AboutSection in the main page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create Why Choose Us section highlighting five key features",
+      "acceptanceCriteria": [
+        "Why Choose Us section is present",
+        "All five features are displayed",
+        "Each feature is clearly labeled"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WhyChooseUsSection.tsx",
+          "operation": "create",
+          "description": "Create Why Choose Us section component displaying five key features: 24/7 Availability, Advanced Technology, Experienced Dentists, Patient-Centered Care, and Modern Amenities. Present each feature with clear labeling and visual hierarchy."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render WhyChooseUsSection component after ServicesSection in the main page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create Reviews section with three testimonials and 5.0 Google Reviews rating",
+      "acceptanceCriteria": [
+        "Reviews section displays all three testimonials with exact text",
+        "Each review shows the reviewer's name",
+        "5.0 Google Reviews rating is visible"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ReviewsSection.tsx",
+          "operation": "create",
+          "description": "Create Reviews/Testimonials section component displaying 5.0 Google Reviews rating prominently and three customer reviews with exact text: 'Too good service. Clean and well maintained clinic. Very nice behaviour.' by Piyali Smp, 'I highly recommend both doctor and staff.' by Nasim Mondal, and 'Very efficient and professional place with all kind of modern amenities.' by Tania Ghosh. Display each review with reviewer name clearly visible."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ReviewsSection component after WhyChooseUsSection in the main page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create Contact section with address, phone, map, contact form, and directions button",
+      "acceptanceCriteria": [
+        "Contact section displays complete address",
+        "Phone number 081006 85532 is shown and clickable",
+        "Google Map is embedded showing clinic location",
+        "Contact form with input fields is present",
+        "'Get Directions' button links to Google Maps with clinic address"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ContactSection.tsx",
+          "operation": "create",
+          "description": "Create Contact section component displaying clinic address '20, Dr. Suresh Sarkar Rd, opposite Green Shire Apartments, Entally, Kolkata, West Bengal 700014', clickable phone number '081006 85532' with tel: link, embedded Google Map iframe showing the clinic location, a contact form with fields for name/email/message, and a 'Get Directions' button linking to Google Maps directions for the clinic address."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ContactSection component after ReviewsSection in the main page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Create appointment booking form for submitting appointment requests",
+      "acceptanceCriteria": [
+        "Appointment booking form is accessible from the hero section CTA",
+        "Form collects patient name, contact information, and preferred date/time",
+        "User receives confirmation after successful submission"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AppointmentForm.tsx",
+          "operation": "create",
+          "description": "Create appointment booking form component with fields for patient name, appointment type, insurance provider (optional), preferred date/time, and contact email. On submission, call the backend submitAppointmentRequest function with the collected data. Display success confirmation message after successful submission. Handle form validation and error states."
+        },
+        {
+          "path": "frontend/src/components/AppointmentModal.tsx",
+          "operation": "create",
+          "description": "Create modal component wrapping AppointmentForm to display appointment booking in an overlay. Include close functionality and proper modal accessibility."
+        },
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Wire the 'Book Appointment' CTA button to open AppointmentModal when clicked."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Create footer with social media links, copyright, and quick navigation",
+      "acceptanceCriteria": [
+        "Footer is present at the bottom of the page",
+        "Social media icons/links are displayed",
+        "Copyright text includes clinic name",
+        "Quick links navigate to corresponding sections"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create footer component containing social media links (placeholder icons for Facebook, Instagram, Twitter), copyright notice '© 2024 Upgrade Smile Dental Clinic. All rights reserved.', and quick navigation links to main sections (About, Services, Contact) using anchor links with smooth scroll."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Footer component at the bottom of the main page layout after all sections."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Implement white and blue dental theme with modern typography, mobile responsiveness, and smooth scrolling",
+      "acceptanceCriteria": [
+        "Primary colors are white and blue variations",
+        "Typography is clean and professional",
+        "Website is fully responsive on mobile devices",
+        "Smooth scroll navigation works between sections",
+        "Overall design feels professional and trustworthy for a medical practice"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure Tailwind theme with dental-appropriate color palette using white as base and blue variations (light blue, medium blue, dark blue) for primary colors. Set up professional typography scale using modern sans-serif fonts. Ensure responsive breakpoints are properly configured."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add global styles for smooth scroll behavior (scroll-behavior: smooth), set base text colors using dental theme colors, define professional medical design styles, and ensure mobile-first responsive base styles are applied."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add section id attributes to each major section component for smooth scroll navigation. Ensure proper spacing and layout structure for all sections."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Display operational information showing 24-hour availability and visit duration",
+      "acceptanceCriteria": [
+        "Operating hours '24 Hours' is clearly displayed",
+        "Visit duration information is visible to users"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WhyChooseUsSection.tsx",
+          "operation": "modify",
+          "description": "Add operational information to the Why Choose Us section showing 'Open 24 Hours' under the 24/7 Availability feature and 'Average Visit Duration: 25 minutes to 3 hours' as additional clinic information displayed prominently within this section."
+        }
+      ]
+    }
+  ]
+}

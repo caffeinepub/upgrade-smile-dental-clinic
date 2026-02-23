@@ -1,2 +1,3 @@
-# upgrade-smile-dental-clinic
-Exported from Caffeine project: Upgrade Smile Dental Clinic
+## Upgrade Smile Dental Clinic
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

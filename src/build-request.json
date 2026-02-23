@@ -1,0 +1,257 @@
+{
+  "kind": "build_request",
+  "title": "Create Upgrade Smile Dental Clinic website",
+  "projectName": "Upgrade Smile Dental",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a hero section displaying 'Upgrade Smile Dental Clinic' as the clinic name, tagline 'Your Smile, Our Priority', and two call-to-action buttons labeled 'Book Appointment' and 'Call Now'. The 'Call Now' button must link to phone number 081006 85532.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Hero Section",
+          "Clinic name",
+          "Tagline (e.g., \"Your Smile, Our Priority\")",
+          "Call-to-action buttons (Book Appointment / Call Now)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays clinic name prominently",
+        "Tagline 'Your Smile, Our Priority' is visible",
+        "Two CTA buttons are present: 'Book Appointment' and 'Call Now'",
+        "'Call Now' button triggers call to 081006 85532"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create an About Us section containing the exact clinic description: 'Upgrade Smile Dental Clinic for a Healthy Smile. At Upgrade Smile, we are committed to providing top-quality dental care with advanced technology and a patient-centered approach. Our experienced team offers a full range of dental services, including preventive care, cosmetic dentistry, orthodontics, and restorative treatments. We prioritize patient comfort, ensuring a stress-free and personalized experience in a modern, welcoming environment. Whether you need routine check-ups, teeth whitening, dental implants, or smile makeovers, we are dedicated to helping you achieve optimal oral health and confidence.'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "About Us",
+          "Upgrade Smile Dental Clinic for a Healthy Smile..."
+        ]
+      },
+      "acceptanceCriteria": [
+        "About section is present on the page",
+        "Full clinic description text is displayed verbatim"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a Services section listing seven dental services: Preventive Care, Cosmetic Dentistry, Orthodontics, Dental Implants, Teeth Whitening, Smile Makeovers, and Restorative Treatments. Each service should be displayed clearly with appropriate visual presentation.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Services Section",
+          "Preventive Care",
+          "Cosmetic Dentistry",
+          "Orthodontics",
+          "Dental Implants",
+          "Teeth Whitening",
+          "Smile Makeovers",
+          "Restorative Treatments"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Services section displays all seven services",
+        "Each service has clear visual separation",
+        "Services are easily readable and well-organized"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a Why Choose Us section highlighting five key features: 24/7 Availability, Advanced Technology, Experienced Dentists, Patient-Centered Care, and Modern Amenities.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Why Choose Us",
+          "24/7 Availability",
+          "Advanced Technology",
+          "Experienced Dentists",
+          "Patient-Centered Care",
+          "Modern Amenities"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Why Choose Us section is present",
+        "All five features are displayed",
+        "Each feature is clearly labeled"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create a Reviews/Testimonials section displaying three customer reviews: 'Too good service. Clean and well maintained clinic. Very nice behaviour.' by Piyali Smp, 'I highly recommend both doctor and staff.' by Nasim Mondal, and 'Very efficient and professional place with all kind of modern amenities.' by Tania Ghosh. Display the clinic's 5.0 Google Reviews rating prominently.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Reviews / Testimonials",
+          "Rating: 5.0 (Google Reviews)",
+          "Too good service. Clean and well maintained clinic. Very nice behaviour.",
+          "I highly recommend both doctor and staff.",
+          "Very efficient and professional place with all kind of modern amenities."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Reviews section displays all three testimonials with exact text",
+        "Each review shows the reviewer's name",
+        "5.0 Google Reviews rating is visible"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a Contact section displaying the clinic address '20, Dr. Suresh Sarkar Rd, opposite Green Shire Apartments, Entally, Kolkata, West Bengal 700014', phone number '081006 85532', an embedded Google Map for the location, a contact form for inquiries, and a 'Get Directions' button that opens Google Maps directions.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Contact Section",
+          "Address: 20, Dr. Suresh Sarkar Rd, opposite Green Shire Apartments, Entally, Kolkata, West Bengal 700014",
+          "Phone: 081006 85532",
+          "Embedded Google Map",
+          "Contact form",
+          "Get Directions button"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact section displays complete address",
+        "Phone number 081006 85532 is shown and clickable",
+        "Google Map is embedded showing clinic location",
+        "Contact form with input fields is present",
+        "'Get Directions' button links to Google Maps with clinic address"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create an appointment booking form that allows users to submit appointment requests. The form should collect necessary patient information for scheduling.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Include appointment booking form",
+          "Book Appointment"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Appointment booking form is accessible from the hero section CTA",
+        "Form collects patient name, contact information, and preferred date/time",
+        "Form submission stores appointment data in the backend",
+        "User receives confirmation after successful submission"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Create a footer containing social media links, copyright notice for Upgrade Smile Dental Clinic, and quick navigation links to main sections (About, Services, Contact).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Footer",
+          "Social media links",
+          "Copyright",
+          "Quick links"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer is present at the bottom of the page",
+        "Social media icons/links are displayed",
+        "Copyright text includes clinic name",
+        "Quick links navigate to corresponding sections"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Implement a clean white and blue dental-themed color palette throughout the website with modern typography, ensuring mobile responsiveness, smooth scrolling between sections, and a professional medical design aesthetic appropriate for a dental clinic.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Clean, white and blue dental-themed color palette",
+          "Modern typography",
+          "Mobile responsive",
+          "Smooth scrolling",
+          "Professional medical design"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary colors are white and blue variations",
+        "Typography is clean and professional",
+        "Website is fully responsive on mobile devices",
+        "Smooth scroll navigation works between sections",
+        "Overall design feels professional and trustworthy for a medical practice"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Display clinic operational information showing 'Open 24 Hours' availability and 'Average Visit Duration: 25 minutes to 3 hours' in an appropriate section of the website.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Hours: Open 24 Hours",
+          "Average Visit Duration: 25 minutes to 3 hours"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Operating hours '24 Hours' is clearly displayed",
+        "Visit duration information is visible to users"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use only React, TypeScript, Tailwind CSS, and Shadcn UI components for the frontend",
+    "Use only Motoko for backend logic in a single-actor architecture",
+    "Do not modify immutable paths: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui",
+    "Phone number must be 081006 85532",
+    "Clinic address must be exactly: 20, Dr. Suresh Sarkar Rd, opposite Green Shire Apartments, Entally, Kolkata, West Bengal 700014"
+  ],
+  "nonGoals": [
+    "Integration with external appointment scheduling systems",
+    "Real-time chat support",
+    "Online payment processing for dental services",
+    "Patient portal or medical records management",
+    "Multi-language support beyond English",
+    "Integration with external review platforms beyond displaying static testimonials",
+    "Email notification system for appointment confirmations"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Professional dental clinic hero background image showing a modern dental office interior with clean white and blue tones (hero-dental.dim_1920x1080.png)",
+      "Dental care icon for Preventive Care service (icon-preventive.dim_64x64.png)",
+      "Dental care icon for Cosmetic Dentistry service (icon-cosmetic.dim_64x64.png)",
+      "Dental care icon for Orthodontics service (icon-orthodontics.dim_64x64.png)",
+      "Dental care icon for Dental Implants service (icon-implants.dim_64x64.png)",
+      "Dental care icon for Teeth Whitening service (icon-whitening.dim_64x64.png)",
+      "Dental care icon for Smile Makeovers service (icon-makeover.dim_64x64.png)",
+      "Dental care icon for Restorative Treatments service (icon-restorative.dim_64x64.png)",
+      "Modern Upgrade Smile Dental Clinic logo with tooth symbol in blue and white (logo-upgrade-smile.dim_200x200.png)"
+    ],
+    "edits": []
+  }
+}

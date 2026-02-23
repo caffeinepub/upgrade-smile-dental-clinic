@@ -1,0 +1,196 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-hero-section-displaying-upgrade-smile-dental-clinic-as-the-clinic-name-tagline-your-smile-our-priority-and-two-call-to-action-buttons-labeled-book-appointment-and-call-now-the-call-now-button-must-link-to-phone-number-081006-85532",
+      "featureTitle": "Create a hero section displaying 'Upgrade Smile Dental Clinic' as the clinic name, tagline 'Your Smile, Our Priority', and two call-to-action buttons labeled 'Book Appointment' and 'Call Now'. The 'Call Now' button must link to phone number 081006 85532.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-about-us-section-containing-the-exact-clinic-description-upgrade-smile-dental-clinic-for-a-healthy-smile-at-upgrade-smile-we-are-committed-to-providing-top-quality-dental-care-with-advanced-technology-and-a-patient-centered-approach-our-experienced-team-offers-a-full-range-of-dental-services-including-preventive-care-cosmetic-dentistry-orthodontics-and-restorative-treatments-we-prioritize-patient-comfort-ensuring-a-stress-free-and-personalized-experience-in-a-modern-welcoming-environment-whether-you-need-routine-check-ups-teeth-whitening-dental-implants-or-smile-makeovers-we-are-dedicated-to-helping-you-achieve-optimal-oral-health-and-confidence",
+      "featureTitle": "Create an About Us section containing the exact clinic description: 'Upgrade Smile Dental Clinic for a Healthy Smile. At Upgrade Smile, we are committed to providing top-quality dental care with advanced technology and a patient-centered approach. Our experienced team offers a full range of dental services, including preventive care, cosmetic dentistry, orthodontics, and restorative treatments. We prioritize patient comfort, ensuring a stress-free and personalized experience in a modern, welcoming environment. Whether you need routine check-ups, teeth whitening, dental implants, or smile makeovers, we are dedicated to helping you achieve optimal oral health and confidence.'",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/AboutSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-services-section-listing-seven-dental-services-preventive-care-cosmetic-dentistry-orthodontics-dental-implants-teeth-whitening-smile-makeovers-and-restorative-treatments-each-service-should-be-displayed-clearly-with-appropriate-visual-presentation",
+      "featureTitle": "Create a Services section listing seven dental services: Preventive Care, Cosmetic Dentistry, Orthodontics, Dental Implants, Teeth Whitening, Smile Makeovers, and Restorative Treatments. Each service should be displayed clearly with appropriate visual presentation.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ServicesSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-why-choose-us-section-highlighting-five-key-features-24-7-availability-advanced-technology-experienced-dentists-patient-centered-care-and-modern-amenities",
+      "featureTitle": "Create a Why Choose Us section highlighting five key features: 24/7 Availability, Advanced Technology, Experienced Dentists, Patient-Centered Care, and Modern Amenities.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/WhyChooseUsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-reviews-testimonials-section-displaying-three-customer-reviews-too-good-service-clean-and-well-maintained-clinic-very-nice-behaviour-by-piyali-smp-i-highly-recommend-both-doctor-and-staff-by-nasim-mondal-and-very-efficient-and-professional-place-with-all-kind-of-modern-amenities-by-tania-ghosh-display-the-clinic-s-5-0-google-reviews-rating-prominently",
+      "featureTitle": "Create a Reviews/Testimonials section displaying three customer reviews: 'Too good service. Clean and well maintained clinic. Very nice behaviour.' by Piyali Smp, 'I highly recommend both doctor and staff.' by Nasim Mondal, and 'Very efficient and professional place with all kind of modern amenities.' by Tania Ghosh. Display the clinic's 5.0 Google Reviews rating prominently.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ReviewsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-contact-section-displaying-the-clinic-address-20-dr-suresh-sarkar-rd-opposite-green-shire-apartments-entally-kolkata-west-bengal-700014-phone-number-081006-85532-an-embedded-google-map-for-the-location-a-contact-form-for-inquiries-and-a-get-directions-button-that-opens-google-maps-directions",
+      "featureTitle": "Create a Contact section displaying the clinic address '20, Dr. Suresh Sarkar Rd, opposite Green Shire Apartments, Entally, Kolkata, West Bengal 700014', phone number '081006 85532', an embedded Google Map for the location, a contact form for inquiries, and a 'Get Directions' button that opens Google Maps directions.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ContactSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-appointment-booking-form-that-allows-users-to-submit-appointment-requests-the-form-should-collect-necessary-patient-information-for-scheduling",
+      "featureTitle": "Create an appointment booking form that allows users to submit appointment requests. The form should collect necessary patient information for scheduling.",
+      "files": [
+        "frontend/src/components/AppointmentForm.tsx",
+        "frontend/src/components/AppointmentModal.tsx",
+        "frontend/src/components/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-footer-containing-social-media-links-copyright-notice-for-upgrade-smile-dental-clinic-and-quick-navigation-links-to-main-sections-about-services-contact",
+      "featureTitle": "Create a footer containing social media links, copyright notice for Upgrade Smile Dental Clinic, and quick navigation links to main sections (About, Services, Contact).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Footer.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-clean-white-and-blue-dental-themed-color-palette-throughout-the-website-with-modern-typography-ensuring-mobile-responsiveness-smooth-scrolling-between-sections-and-a-professional-medical-design-aesthetic-appropriate-for-a-dental-clinic",
+      "featureTitle": "Implement a clean white and blue dental-themed color palette throughout the website with modern typography, ensuring mobile responsiveness, smooth scrolling between sections, and a professional medical design aesthetic appropriate for a dental clinic.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-display-clinic-operational-information-showing-open-24-hours-availability-and-average-visit-duration-25-minutes-to-3-hours-in-an-appropriate-section-of-the-website",
+      "featureTitle": "Display clinic operational information showing 'Open 24 Hours' availability and 'Average Visit Duration: 25 minutes to 3 hours' in an appropriate section of the website.",
+      "files": [
+        "frontend/src/components/WhyChooseUsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
